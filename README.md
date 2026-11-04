@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=header&text=NamhyunKo's%20GitHub%20😎&fontColor=FFFFFF&fontSize=36&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=150&section=header&text=NamhyunKo's%20GitHub%20😎&fontColor=FFFFFF&fontSize=32&animation=fadeIn" />
 
 ### AI Agent Developer & Security Engineer
 **LangGraph/LangChain · FastMCP · RAG/GraphRAG · Secure Backend · LLM & Security**
@@ -36,27 +36,21 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 
 ---
 
-## 🔎 핵심 프로젝트 한눈에 보기
-
-| 프로젝트 | 핵심 기여 | 검증 자료 |
-| --- | --- | --- |
-| **CLEAR** | MCP DLP Gateway 개발 리드, LangGraph 기반 LLM Judge 판단 워크플로우 설계·구현 | [저장소](https://github.com/sejong-capstone-seirenes/clear) |
-| **Sapiens** | Web3 취약점 분석을 위한 Agentic RAG 및 지식 그래프 파이프라인 개발 | [랜딩 페이지](https://sapiens.team/) · [지식 그래프](https://github.com/NamhyeonKo/web3_bugclass_ontology) |
-| **Nuclei 기여** | CVE-2025-23061 재현 환경 구축 및 ProjectDiscovery 공식 탐지 템플릿 기여 | [병합 PR #12941](https://github.com/projectdiscovery/nuclei-templates/pull/12941) · [재현 환경](https://github.com/NamhyeonKo/mongoose-cve-lab) |
-
----
-
 ## 🧭 Journey & Projects
 
-- **[2026.03 ~ 2026.06] 세종대학교 캡스톤 디자인 - CLEAR (MCP DLP Gateway)**
+- **[2026.07 ~ 현재] 오픈소스 개인 프로젝트 - Agent Tooling**
+  - **TOW (Tag Ontology for Wiki)** — [tag-ontology-wiki](https://github.com/NamhyeonKo/tag-ontology-wiki)
+    - Obsidian vault를 관리하는 AI 에이전트 스킬 플러그인 (Claude Code · Codex · Antigravity 공용, 11개 스킬)
+    - 승인 게이트 + 본문 바이트 비교(`verify-body`)로 내용 보존 검증, 실제 호스트 × 워크플로우 시나리오 평가
+  - **Tag Ontology** — [obsidian-tag-ontology](https://github.com/NamhyeonKo/obsidian-tag-ontology), [Obsidian 커뮤니티 플러그인](https://community.obsidian.md/plugins/tag-ontology)
+    - 태그 계층을 Obsidian 그래프 뷰에서 탐색하는 플러그인 + `tag-ontology` npm 라이브러리·CLI (TypeScript)
+    - strict TypeScript, JSON 출력·종료 코드 계약, GitHub Actions 릴리스 자동화, 테스트 344개
+
+- **[2026.03 ~ 2026.06] 세종대학교 캡스톤 디자인 - CLEAR (MCP DLP Gateway) · 캡스톤디자인 경진대회 최우수상**
   - **CLEAR (MCP DLP Gateway)** — [sejong-capstone-seirenes/clear](https://github.com/sejong-capstone-seirenes/clear)
     - LLM Agent MCP Tool Call 민감 데이터 유출 탐지·차단 DLP 파이프라인 
     - LangGraph StateGraph 기반 DLP 판단 파이프라인 설계 및 구현
     - LLM Judge 및 필터링 지시서 생성: Anthropic, Ollama, Gemini SDK 다중 프로바이더 지원 및 2단계 결정 트리 프롬프트 설계, JSON 기반 필터링 지시서 생성
-
-- **[2026.02 ~ 현재] 서브 프로젝트 - YouMean (Web search tool with LLM)**
-  - **YouMean** — [guri-amsa-bridge/you-mean (Private)](https://github.com/guri-amsa-bridge/you-mean)
-    - Query rewriting → Retrieval → Rerank → Grounded Answer (Citations) 파이프라인 설계 및 구현
 
 - **[2025.07 ~ 2026.02] 차세대 보안리더 양성 프로그램 (BoB 14기) - 보안제품개발**
   - **Sapiens (Web3 Vibe Audit Agent)** — [TeamSapiens/sapien (Private)](https://github.com/TeamSapiens/sapien), [랜딩 페이지](https://sapiens.team/)
@@ -94,17 +88,21 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 3. **LLM의 민감 정보 유출 방지 기술의 동향과 한계**
    - 박준영, **고남현**, 김준식, 김도영, 윤주범 | 한국정보과학회 2026 KSII Spring Conference (2026.05)
 4. **SAPIENS — Ontology, Graph RAG, Agentic AI를 통합한 지능형 Web3 보안 감사 시스템 설계**
-   - 김진겸, **고남현**, 이학성, 최민석, 이정현, 문병석 | 한국정보보호학회 CISC-W'25 (2025.12)
+   - 김진겸, **고남현**, 이학성, 최민석, 이정현, 문병석 | 한국정보보호학회 CISC-W'25 (2025.11)
 5. **만료된 Access Token의 허니토큰화 — 디셉션 기반 비인가 탐지 기법 연구**
    - **고남현 (제1저자)**, 김종현 | 한국정보보호학회 CISC-S'25 (2025.06)
 
 ### 🏅 수상 및 자격증
-- **AWS Certified AI Practitioner** | Amazon Web Services (2026.07)
-- **2026 정보보호학과 캡스톤디자인 경진대회 최우수상** | 세종대학교 (2026.06)
+- **정보보호학과 캡스톤디자인 경진대회 최우수상** | 세종대학교 (2026.06)
 - **한국정보보호학회장상 (우수논문상)** | 한국정보보호학회 CISC-S'26 (2026.05)
 - **차세대 보안리더 양성 프로그램 (BoB) 14기 수료 및 그랑프리** | 과학기술정보통신부 / KITRI (2026.02)
 - **제12회 전국 ICT 융합 공모전 장려상** | 한국ICT융합협회 (2025.11)
+- **데이터분석 준전문가 (ADsP)** | 한국데이터산업진흥원 (2026.08)
+- **AWS Certified AI Practitioner** | Amazon Web Services (2026.07)
 - **SQL 개발자 (SQLD)** | 한국데이터산업진흥원 (2024.12)
+
+### 🌐 대외활동
+- **RSAC 2026 Conference 참관** | San Francisco, 4일 전 일정 (2026.03)
 
 ---
 
