@@ -39,12 +39,11 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 ## 🧭 Journey & Projects
 
 - **[2026.07 ~ 현재] 오픈소스 개인 프로젝트 - Agent Tooling**
-  - **TOW (Tag Ontology for Wiki)** — [tag-ontology-wiki](https://github.com/NamhyeonKo/tag-ontology-wiki)
-    - Obsidian vault를 관리하는 AI 에이전트 스킬 플러그인 (Claude Code · Codex · Antigravity 공용, 11개 스킬)
-    - 승인 게이트 + 본문 바이트 비교(`verify-body`)로 내용 보존 검증, 실제 호스트 × 워크플로우 시나리오 평가
-  - **Tag Ontology** — [obsidian-tag-ontology](https://github.com/NamhyeonKo/obsidian-tag-ontology), [Obsidian 커뮤니티 플러그인](https://community.obsidian.md/plugins/tag-ontology)
-    - 태그 계층을 Obsidian 그래프 뷰에서 탐색하는 플러그인 + `tag-ontology` npm 라이브러리·CLI (TypeScript)
-    - strict TypeScript, JSON 출력·종료 코드 계약, GitHub Actions 릴리스 자동화, 테스트 344개
+  - **Tag Ontology** — 태그 사전을 기반으로 문서의 태그 관계를 관리하고 탐색하는 오픈소스 프로젝트
+    - **Obsidian 플러그인** — 태그의 상위·하위·관련 관계를 관리하고 2D·3D 그래프와 트리에서 탐색. [저장소](https://github.com/NamhyeonKo/obsidian-tag-ontology) · [Obsidian Community Plugins](https://community.obsidian.md/plugins/tag-ontology)
+    - **VS Code 확장** — 프로젝트의 `.tow/tag-dictionary.json`을 사이드바에서 편집하고 태그 계층과 문서 연결을 그래프로 탐색. [저장소](https://github.com/NamhyeonKo/vscode-tag-ontology) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology)
+    - **TypeScript 라이브러리·CLI** — 태그 사전 검증·조회·편집을 지원하며, CLI는 자동화를 위한 JSON 출력과 종료 코드를 제공. [저장소](https://github.com/NamhyeonKo/tag-ontology) · [npm](https://www.npmjs.com/package/tag-ontology)
+    - **TOW (Tag Ontology for Wiki)** — Tag Ontology CLI로 태그를 조회하고 사전을 검증하는 Obsidian vault 관리용 에이전트 스킬 플러그인. Claude Code·Codex·Antigravity를 지원하며, 승인 절차와 본문 바이트 비교(`verify-body`)로 내용 보존을 검증. [저장소](https://github.com/NamhyeonKo/tag-ontology-wiki)
 
 - **[2026.03 ~ 2026.06] 세종대학교 캡스톤 디자인 - CLEAR (MCP DLP Gateway) · 캡스톤디자인 경진대회 최우수상**
   - **CLEAR (MCP DLP Gateway)** — [sejong-capstone-seirenes/clear](https://github.com/sejong-capstone-seirenes/clear)
