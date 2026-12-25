@@ -32,18 +32,21 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 - **Frameworks**: LangChain, LangGraph, FastMCP
 - **Knowledge**: RAG & Graph RAG, 지식 그래프 기반 추론
 - **Operations**: 검색, 평가, 자동화 워크플로우
-- **Security**: LLM DLP(Data Loss Prevention) Gateway, 스마트 컨트랙트 감사 자동화, 웹 보안 및 디셉션(Deception) 탐지
+- **Security**: LLM DLP(Data Loss Prevention) Gateway, 스마트 컨트랙트 감사 자동화, 웹 보안 및 디셉션(Deception) 탐지, AI 인프라 노출 점검
 
 ---
 
 ## 🧭 Journey & Projects
 
+- **[2026.12 ~ 현재] 오픈소스 보안 기여**
+  - **Nuclei Templates**: 인증 없이 열린 Mastra 에이전트 서버 탐지 템플릿 ([PR #18625](https://github.com/projectdiscovery/nuclei-templates/pull/18625), 2026.12 병합)
+
 - **[2026.07 ~ 현재] 오픈소스 개인 프로젝트 - 개념 태그 기반 문서 탐색**
-  - **Tag Ontology**: 개념 태그와 문서 설명으로 색인을 만들고, 사람과 에이전트가 필요한 원문을 찾아 읽도록 돕는 도구 모음
-    - **Obsidian 플러그인**: 태그의 상위·하위·관련 관계를 관리하고 2D·3D 그래프와 트리에서 탐색. [저장소](https://github.com/NamhyeonKo/obsidian-tag-ontology) · [Obsidian Community Plugins](https://community.obsidian.md/plugins/tag-ontology)
-    - **VS Code 확장**: 프로젝트의 `.tow/tag-dictionary.json`을 사이드바에서 편집하고 태그 계층과 문서 연결을 그래프로 탐색. [저장소](https://github.com/NamhyeonKo/vscode-tag-ontology) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology)
-    - **TypeScript 라이브러리·CLI**: 태그 사전 검증·조회·편집을 지원하며, CLI는 자동화를 위한 JSON 출력과 종료 코드를 제공. [저장소](https://github.com/NamhyeonKo/tag-ontology) · [npm](https://www.npmjs.com/package/tag-ontology)
-    - **TOW (Tag Ontology for Wiki)**: Tag Ontology CLI로 태그를 조회하고 사전을 검증하는 Obsidian vault 관리용 에이전트 스킬 플러그인. Claude Code·Codex·Antigravity를 지원하며, 승인 절차와 본문 바이트 비교(`verify-body`)로 내용 보존을 검증. [저장소](https://github.com/NamhyeonKo/tag-ontology-wiki)
+  - **Tag Ontology**: 개념 태그와 문서 설명으로 색인을 만들고, 사람과 에이전트가 필요한 원문을 찾아 읽도록 돕는 도구 모음. [공식 사이트](https://tag-ontology.github.io) · [GitHub 조직](https://github.com/tag-ontology)
+    - **Obsidian 플러그인**: 태그의 상위·하위·관련 관계를 관리하고 2D·3D 그래프와 트리에서 탐색. [저장소](https://github.com/tag-ontology/obsidian-tag-ontology) · [Obsidian Community Plugins](https://community.obsidian.md/plugins/tag-ontology)
+    - **VS Code 확장**: 프로젝트의 `.tow/tag-dictionary.json`을 사이드바에서 편집하고 태그 계층과 문서 연결을 그래프로 탐색. [저장소](https://github.com/tag-ontology/vscode-tag-ontology) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology)
+    - **TypeScript 라이브러리·CLI**: 태그 사전 검증·조회·편집을 지원하며, CLI는 자동화를 위한 JSON 출력과 종료 코드를 제공. [저장소](https://github.com/tag-ontology/tag-ontology) · [npm](https://www.npmjs.com/package/tag-ontology)
+    - **TOW (Tag Ontology for Wiki)**: Tag Ontology CLI로 태그를 조회하고 사전을 검증하는 Obsidian vault 관리용 에이전트 스킬 플러그인. Claude Code·Codex·Antigravity를 지원하며, 승인 절차와 본문 바이트 비교(`verify-body`)로 내용 보존을 검증. [저장소](https://github.com/tag-ontology/tag-ontology-wiki)
 
 - **[2026.03 ~ 2026.06] 세종대학교 캡스톤 디자인 - CLEAR (MCP DLP Gateway) · 캡스톤디자인 경진대회 최우수상**
   - **CLEAR (MCP DLP Gateway)** — [sejong-capstone-seirenes/clear](https://github.com/sejong-capstone-seirenes/clear)
@@ -79,16 +82,18 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 
 ## 📝 Publications & Awards
 
-### 🎓 학술대회 논문 (5편)
-1. **데이터 유출 방지를 위한 가상 추상화 도구(VAT) 기반 LLM 에이전트 하이브리드 보안 아키텍처**
+### 🎓 학술대회 논문 (6편)
+1. **Don't Let Your Agent Read Everything: Erasing an Agent's Over-fetched Data**
+   - **고남현 (제2저자)** | ICONI 2026, 국제학술대회 (2026.12)
+2. **데이터 유출 방지를 위한 가상 추상화 도구(VAT) 기반 LLM 에이전트 하이브리드 보안 아키텍처**
    - 김도영, 박준영, 김준식, **고남현**, 윤주범 | 한국정보처리학회 ASK 2026 (2026.05)
-2. **에이전틱 AI 환경에서의 데이터 과다 수집 위협 분석**
+3. **에이전틱 AI 환경에서의 데이터 과다 수집 위협 분석**
    - 김준식, **고남현**, 김도영, 박준영, 윤주범 | 한국정보보호학회 CISC-S'26 (2026.05)
-3. **LLM의 민감 정보 유출 방지 기술의 동향과 한계**
+4. **LLM의 민감 정보 유출 방지 기술의 동향과 한계**
    - 박준영, **고남현**, 김준식, 김도영, 윤주범 | 한국정보과학회 2026 KSII Spring Conference (2026.05)
-4. **SAPIENS — Ontology, Graph RAG, Agentic AI를 통합한 지능형 Web3 보안 감사 시스템 설계**
+5. **SAPIENS — Ontology, Graph RAG, Agentic AI를 통합한 지능형 Web3 보안 감사 시스템 설계**
    - 김진겸, **고남현**, 이학성, 최민석, 이정현, 문병석 | 한국정보보호학회 CISC-W'25 (2025.11)
-5. **만료된 Access Token의 허니토큰화 — 디셉션 기반 비인가 탐지 기법 연구**
+6. **만료된 Access Token의 허니토큰화 — 디셉션 기반 비인가 탐지 기법 연구**
    - **고남현 (제1저자)**, 김종현 | 한국정보보호학회 CISC-S'25 (2025.06)
 
 ### 🏅 수상 및 자격증
@@ -96,6 +101,7 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 - **한국정보보호학회장상 (우수논문상)** | 한국정보보호학회 CISC-S'26 (2026.05)
 - **차세대 보안리더 양성 프로그램 (BoB) 14기 수료 및 그랑프리** | 과학기술정보통신부 / KITRI (2026.02)
 - **제12회 전국 ICT 융합 공모전 장려상** | 한국ICT융합협회 (2025.11)
+- **정보처리기사** | 한국산업인력공단 (2026.12)
 - **데이터분석 준전문가 (ADsP)** | 한국데이터산업진흥원 (2026.08)
 - **AWS Certified AI Practitioner** | Amazon Web Services (2026.07)
 - **SQL 개발자 (SQLD)** | 한국데이터산업진흥원 (2024.12)
