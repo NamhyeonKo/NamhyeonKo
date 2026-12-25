@@ -83,7 +83,7 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 
 ### 🎓 학술대회 논문 (6편)
 1. **Don't Let Your Agent Read Everything: Erasing an Agent's Over-fetched Data**
-   - **고남현 (제2저자)** | ICONI 2026, 국제학술대회 (2026.12)
+   - 박준영, **고남현**, 김도영, 김준식, 윤주범, 박기웅 | ICONI 2026, 국제학술대회 (2026.12)
 2. **데이터 유출 방지를 위한 가상 추상화 도구(VAT) 기반 LLM 에이전트 하이브리드 보안 아키텍처**
    - 김도영, 박준영, 김준식, **고남현**, 윤주범 | 한국정보처리학회 ASK 2026 (2026.05)
 3. **에이전틱 AI 환경에서의 데이터 과다 수집 위협 분석**
