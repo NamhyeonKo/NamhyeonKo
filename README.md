@@ -38,15 +38,14 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 
 ## 🧭 Journey & Projects
 
-- **[2026.12 ~ 현재] 오픈소스 보안 기여**
-  - **Nuclei Templates**: 인증 없이 열린 Mastra 에이전트 서버 탐지 템플릿 ([PR #18625](https://github.com/projectdiscovery/nuclei-templates/pull/18625), 2026.12 병합)
-
-- **[2026.07 ~ 현재] 오픈소스 개인 프로젝트 - 개념 태그 기반 문서 탐색**
-  - **Tag Ontology**: 개념 태그와 문서 설명으로 색인을 만들고, 사람과 에이전트가 필요한 원문을 찾아 읽도록 돕는 도구 모음. [공식 사이트](https://tag-ontology.github.io) · [GitHub 조직](https://github.com/tag-ontology)
+- **[2026.07 ~ 현재] 오픈소스 활동**
+  - **개인 프로젝트 - Tag Ontology**: 개념 태그와 문서 설명으로 색인을 만들고, 사람과 에이전트가 필요한 원문을 찾아 읽도록 돕는 도구 모음. [공식 사이트](https://tag-ontology.github.io) · [GitHub 조직](https://github.com/tag-ontology)
     - **Obsidian 플러그인**: 태그의 상위·하위·관련 관계를 관리하고 2D·3D 그래프와 트리에서 탐색. [저장소](https://github.com/tag-ontology/obsidian-tag-ontology) · [Obsidian Community Plugins](https://community.obsidian.md/plugins/tag-ontology)
     - **VS Code 확장**: 프로젝트의 `.tow/tag-dictionary.json`을 사이드바에서 편집하고 태그 계층과 문서 연결을 그래프로 탐색. [저장소](https://github.com/tag-ontology/vscode-tag-ontology) · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=namhyeonko.tag-ontology)
     - **TypeScript 라이브러리·CLI**: 태그 사전 검증·조회·편집을 지원하며, CLI는 자동화를 위한 JSON 출력과 종료 코드를 제공. [저장소](https://github.com/tag-ontology/tag-ontology) · [npm](https://www.npmjs.com/package/tag-ontology)
     - **TOW (Tag Ontology for Wiki)**: Tag Ontology CLI로 태그를 조회하고 사전을 검증하는 Obsidian vault 관리용 에이전트 스킬 플러그인. Claude Code·Codex·Antigravity를 지원하며, 승인 절차와 본문 바이트 비교(`verify-body`)로 내용 보존을 검증. [저장소](https://github.com/tag-ontology/tag-ontology-wiki)
+  - **외부 기여 - Nuclei Templates**: 보안 스캐너 Nuclei의 공식 템플릿 저장소에 AI 서버의 노출과 취약점을 찾는 점검 템플릿을 기여. [저장소](https://github.com/projectdiscovery/nuclei-templates)
+    - 인증 없이 열린 Mastra 에이전트 서버 탐지 템플릿 ([PR #18625](https://github.com/projectdiscovery/nuclei-templates/pull/18625), 2026.12 병합)
 
 - **[2026.03 ~ 2026.06] 세종대학교 캡스톤 디자인 - CLEAR (MCP DLP Gateway) · 캡스톤디자인 경진대회 최우수상**
   - **CLEAR (MCP DLP Gateway)** — [sejong-capstone-seirenes/clear](https://github.com/sejong-capstone-seirenes/clear)
