@@ -48,13 +48,13 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
     - 인증 없이 열린 Mastra 에이전트 서버 탐지 템플릿 ([PR #18625](https://github.com/projectdiscovery/nuclei-templates/pull/18625), 2026.12 병합)
 
 - **[2026.03 ~ 2026.06] 세종대학교 캡스톤 디자인 - CLEAR (MCP DLP Gateway) · 캡스톤디자인 경진대회 최우수상**
-  - **CLEAR (MCP DLP Gateway)** — [sejong-capstone-seirenes/clear](https://github.com/sejong-capstone-seirenes/clear)
+  - **CLEAR (MCP DLP Gateway)** — sejong-capstone-seirenes/clear (Private)
     - LLM Agent MCP Tool Call 민감 데이터 유출 탐지·차단 DLP 파이프라인 
     - LangGraph StateGraph 기반 DLP 판단 파이프라인 설계 및 구현
     - LLM Judge 및 필터링 지시서 생성: Anthropic, Ollama, Gemini SDK 다중 프로바이더 지원 및 2단계 결정 트리 프롬프트 설계, JSON 기반 필터링 지시서 생성
 
 - **[2025.07 ~ 2026.02] 차세대 보안리더 양성 프로그램 (BoB 14기) - 보안제품개발**
-  - **Sapiens (Web3 Vibe Audit Agent)** — [TeamSapiens/sapien (Private)](https://github.com/TeamSapiens/sapien), [랜딩 페이지](https://sapiens.team/)
+  - **Sapiens (Web3 Vibe Audit Agent)** — TeamSapiens/sapien (Private)
     - 차세대 AI Agentic 스마트 컨트랙트 취약점 분석 시스템 개발 (BoB 그랑프리 프로젝트)
     - LangGraph, RAG 기반 멀티 에이전트 시스템(MAS) 설계 및 지식 그래프(KG)를 활용한 환각 방지 아키텍처 구현
     - 코드, 문서, Web3 지식을 온톨로지화하여 에이전트 추론 정확도 향상 및 PoC 검증 자동화 파이프라인 구축
@@ -112,7 +112,6 @@ LangChain, LangGraph, RAG, 그리고 Graph RAG를 중심으로, 구조화된 지
 
 ## 📚 Study (CS / Algorithm)
 - [PS_practice](https://github.com/NamhyeonKo/PS_practice) — 코딩테스트 및 알고리즘 문제풀이 기록
-- [sejong_university](https://github.com/NamhyeonKo/sejong_university) — CS 전공 과제 및 전공 지식 학습 내용 정리
 
 ---
 
