@@ -5,7 +5,7 @@
 ### AI Agent Developer & Security Engineer
 **LangGraph/LangChain · FastMCP · RAG/GraphRAG · Secure Backend · LLM & Security**
 
-<a href="https://www.linkedin.com/in/namhyun-ko/"><img src="assets/linkedin.svg" alt="LinkedIn" height="36" /></a>&nbsp;&nbsp;<a href="https://go-top.tistory.com/"><img src="assets/blog.svg" alt="Blog" height="36" /></a>&nbsp;&nbsp;<a href="https://rhskagus.notion.site/CTF-write-up-d1d31877ecca4962b241374e5aa6d838?pvs=4"><img src="assets/write-ups.svg" alt="CTF Write-ups" height="36" /></a>
+<a href="https://www.linkedin.com/in/namhyun-ko/"><img src="assets/linkedin.svg" alt="LinkedIn" height="30" /></a>&nbsp;&nbsp;<a href="https://go-top.tistory.com/"><img src="assets/blog.svg" alt="Blog" height="30" /></a>&nbsp;&nbsp;<a href="https://rhskagus.notion.site/CTF-write-up-d1d31877ecca4962b241374e5aa6d838?pvs=4"><img src="assets/write-ups.svg" alt="CTF Write-ups" height="30" /></a>
 
 </div>
 
